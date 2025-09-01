@@ -1,0 +1,10 @@
+langchain
+python-dotenv
+langchain_groq
+langchain_community
+python-telegram-bot
+tldextract
+telegram
+bs4
+langdetect
+langchain_core
